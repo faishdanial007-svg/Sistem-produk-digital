@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    min-height: 100vh;
+    padding: 30px;
+}
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+    color: #000000;
+    margin-bottom: 10px;
+}
+p {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 30px;
+}
+.desc {
+    text-align: center;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+button {
+    display: block;
+    margin: 0 auto 25px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#status {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #f8fafc;
+    border-left: 5px solid #2563eb;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #475569;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
